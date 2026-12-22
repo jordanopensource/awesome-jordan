@@ -116,6 +116,7 @@ injection ability.
 * [Bella](https://github.com/kdaoudieh/Bella) - Pure Python post-exploitation data mining and remote administration tool for macOS.
 * [Diglett](https://github.com/OpenSooq/Diglett) - Diglett is a cron management system that manage all your cron jobs without modifying crontab. Handles locking, logging, error emails, and more.
 * [Django Truncate](https://github.com/KhaledElAnsari/django-truncate) - A simple library to help you truncate your tables with one simple command Edit
+* [Gegen](https://github.com/fattymango/gegen) - Free, local match analysis for amateur football: turns a match video into possession, shots, passes, heat maps, player stats and a tactical board.
 * [Gloom](https://github.com/OpenSooq/Gloom) -  Gloom is an opensource service that takes long URLs and squeezes them into fewer characters to make a link that is easier to share, tweet, or email to friends.
 * [HTML2X](https://github.com/mwmansour/html2x) -  Convert HTML links/files to PNG, JPG, or PDF files.
 * [Hamood-Bot](https://github.com/ka-chng/hamood-bot) - Full stack discord python bot with features such as commenting on userprofiles and full setup database and event handlers.
